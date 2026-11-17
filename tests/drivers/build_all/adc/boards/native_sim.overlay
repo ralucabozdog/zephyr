@@ -730,6 +730,14 @@
 				spi-max-frequency = <0>;
 				#io-channel-cells = <1>;
 			};
+
+			test_spi_ad7091r: ad7091r@3b {
+				compatible = "adi,ad7091r";
+				reg = <0x3b>;
+				spi-max-frequency = <0>;
+				#io-channel-cells = <1>;
+				convst-gpios = <&test_gpio 0 0>;
+			};
 		};
 
 		test_gpio: gpio@deadbeef {
