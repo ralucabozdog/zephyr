@@ -1,0 +1,30 @@
+/*
+ * SPDX-FileCopyrightText: Copyright (c) 2026 Analog Devices, Inc.
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+#ifndef ZEPHYR_INCLUDE_DT_BINDINGS_MFD_AD74115H_H_
+#define ZEPHYR_INCLUDE_DT_BINDINGS_MFD_AD74115H_H_
+
+/**
+ * @name AD74115H channel functions
+ *
+ * Values of the adi,ch-func property, as in the CH_FUNC_SETUP register.
+ * @{
+ */
+#define AD74115H_CH_FUNC_HIGH_IMPEDANCE                0
+#define AD74115H_CH_FUNC_VOLTAGE_OUTPUT                1
+#define AD74115H_CH_FUNC_CURRENT_OUTPUT                2
+#define AD74115H_CH_FUNC_VOLTAGE_INPUT                 3
+#define AD74115H_CH_FUNC_CURRENT_INPUT_EXT_POWER       4
+#define AD74115H_CH_FUNC_CURRENT_INPUT_LOOP_POWER      5
+#define AD74115H_CH_FUNC_2_WIRE_RESISTANCE_INPUT       6
+#define AD74115H_CH_FUNC_3_4_WIRE_RESISTANCE_INPUT     7
+#define AD74115H_CH_FUNC_DIGITAL_INPUT_LOGIC           8
+#define AD74115H_CH_FUNC_DIGITAL_INPUT_LOOP_POWER      9
+#define AD74115H_CH_FUNC_CURRENT_OUTPUT_HART           10
+#define AD74115H_CH_FUNC_CURRENT_INPUT_EXT_POWER_HART  11
+#define AD74115H_CH_FUNC_CURRENT_INPUT_LOOP_POWER_HART 12
+/** @} */
+
+#endif /* ZEPHYR_INCLUDE_DT_BINDINGS_MFD_AD74115H_H_ */
