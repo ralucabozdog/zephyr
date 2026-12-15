@@ -762,6 +762,19 @@
 				spi-max-frequency = <0>;
 				#io-channel-cells = <1>;
 			};
+
+			test_spi_ad74115h: ad74115h@3d {
+				compatible = "adi,ad74115h";
+				reg = <0x3d>;
+				spi-max-frequency = <0>;
+				reset-gpios = <&test_gpio 0 0>;
+				adi,ch-func = <3>;
+
+				test_spi_ad74115h_adc: adc-controller {
+					compatible = "adi,ad74115h-adc";
+					#io-channel-cells = <1>;
+				};
+			};
 		};
 
 		test_gpio: gpio@deadbeef {
