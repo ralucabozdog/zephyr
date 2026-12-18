@@ -11,7 +11,9 @@ single-channel software configurable input/output in a `mikroBUS`_ form
 factor.
 
 The shield configures the channel for voltage input and exposes the primary
-ADC conversion as ADC channel 0, measuring 0 V to 12 V with 16-bit resolution.
+ADC conversion as ADC channel 0, measuring 0 V to 12 V with 16-bit resolution. The GPIO_A to
+GPIO_D pins of the AD74115H drive the LD2 to LD5 LEDs, available as a
+``gpio-leds`` node.
 
 Requirements
 ************
